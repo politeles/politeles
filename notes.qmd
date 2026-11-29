@@ -1,0 +1,14 @@
+---
+title: "Notes"
+subtitle: "Cheat sheets and how-tos I wrote for myself since 2015: Kubernetes, Linux, Docker, databases and more."
+title-block-banner: true
+toc: false
+listing:
+  contents: notes
+  sort: "date desc"
+  type: table
+  fields: [date, title, categories]
+  categories: true
+  sort-ui: true
+  filter-ui: true
+---

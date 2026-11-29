@@ -1,0 +1,16 @@
+---
+title: "Música"
+subtitle: "Análisis y comentarios de obras, escritos durante mis estudios de violín."
+title-block-banner: true
+toc: false
+lang: es
+listing:
+  contents: music
+  sort: "date desc"
+  type: default
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+Toco el violín en el cuarteto de cuerda [Tres Más Uno](https://tresmasuno.es/).

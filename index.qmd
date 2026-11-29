@@ -1,14 +1,26 @@
 ---
-title: "Blog Personal de José Enrique Pons"
-listing:
-  contents: posts
-  sort: "date desc"
-  type: default
-  categories: true
-  sort-ui: false
-  filter-ui: false
-page-layout: full
+title: "José Enrique Pons"
+subtitle: "Enterprise & AI architect. I write about agentic AI, AI governance and what it takes to run AI in production."
 title-block-banner: true
+toc: false
+listing:
+  - id: latest
+    contents: posts
+    sort: "date desc"
+    type: grid
+    max-items: 4
+    categories: false
+    sort-ui: false
+    filter-ui: false
 ---
 
+I'm an Expert Architect at NTT DATA, with 20 years spanning development, operations and enterprise architecture in Spain, Belgium and Germany. Before the current AI wave I earned a PhD in Computer Science, working on fuzzy temporal databases at the University of Granada and Ghent University.
 
+This site collects what I research and build: long-form [articles](articles.qmd) on agentic AI and architecture, technical [notes](notes.qmd) I keep for myself, [talks and papers](talks.qmd), and some writing on [music](music.qmd). More [about me](about.qmd).
+
+## Latest articles
+
+::: {#latest}
+:::
+
+[All articles →](articles.qmd)
