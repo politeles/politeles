@@ -22,7 +22,7 @@ At NTT DATA I work as an Expert Architect on agentic AI for financial services: 
 
 I like to ride the architect elevator: from the executive decision down to Kubernetes, certificates and pipelines. I also enjoy mentoring and helping colleagues grow.
 
-I trained as a researcher. I hold a PhD in Computer Science and Artificial Intelligence from the University of Granada and a PhD from Ghent University, both on modelling and querying imprecise temporal information in databases. In 2026 I gave a tutorial on engineering reliable multi-agent systems at IEEE CAI. See [Talks & Papers](talks.qmd).
+I trained as a researcher. I hold a joint PhD from Ghent University and the University of Granada (2013) on storing and querying imprecise temporal information in databases, with a dozen peer-reviewed papers at venues such as IPMU, FQAS, EUSFLAT and the International Journal of Computational Intelligence Systems. In 2026 I gave a tutorial on engineering reliable multi-agent systems at IEEE CAI. See [Talks & Papers](talks.qmd).
 
 {{< video https://youtu.be/EgTm8REJfXo >}}
 
