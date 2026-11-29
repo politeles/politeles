@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2021-12-23">
+<meta name="description" content="List of commands for AWS CLI and Powershell">
+
+<title>AWS commands cheat sheet – José Enrique Pons</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-cb61c712ca1a7fe70a83faed8e4da2d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-RQNWGYTYCC"></script>
+
+<script type="text/plain" cookie-consent="tracking">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RQNWGYTYCC', { 'anonymize_ip': true});
+</script>
+
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"headline",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":""
+  ,
+"language":"en"
+  });
+});
+</script> 
+  
+
+
+<link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="AWS commands cheat sheet – José Enrique Pons">
+<meta property="og:description" content="List of commands for AWS CLI and Powershell">
+<meta property="og:site_name" content="José Enrique Pons">
+<meta name="twitter:title" content="AWS commands cheat sheet – José Enrique Pons">
+<meta name="twitter:description" content="List of commands for AWS CLI and Powershell">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">José Enrique Pons</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../articles.html"> 
+<span class="menu-text">Articles</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../notes.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../talks.html"> 
+<span class="menu-text">Talks &amp; Papers</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../music.html"> 
+<span class="menu-text">Música</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="../articles.xml"> <i class="bi bi-rss" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/politeles/"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://medium.com/@jenrike.pons"> <i class="bi bi-medium" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/politeles"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">AWS commands cheat sheet</h1>
+                  <div>
+        <div class="description">
+          List of commands for AWS CLI and Powershell
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">aws</div>
+                <div class="quarto-category">cli</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">December 23, 2021</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#aws-commands-cheat-sheet" id="toc-aws-commands-cheat-sheet" class="nav-link active" data-scroll-target="#aws-commands-cheat-sheet">AWS commands cheat sheet</a>
+  <ul class="collapse">
+  <li><a href="#s3" id="toc-s3" class="nav-link" data-scroll-target="#s3">S3</a></li>
+  <li><a href="#configure" id="toc-configure" class="nav-link" data-scroll-target="#configure">Configure</a></li>
+  <li><a href="#create-a-bucket" id="toc-create-a-bucket" class="nav-link" data-scroll-target="#create-a-bucket">Create a bucket</a></li>
+  <li><a href="#list-buckets" id="toc-list-buckets" class="nav-link" data-scroll-target="#list-buckets">list buckets</a></li>
+  <li><a href="#upload-files" id="toc-upload-files" class="nav-link" data-scroll-target="#upload-files">upload files</a>
+  <ul class="collapse">
+  <li><a href="#list-files" id="toc-list-files" class="nav-link" data-scroll-target="#list-files">list files</a></li>
+  <li><a href="#change-storage-class" id="toc-change-storage-class" class="nav-link" data-scroll-target="#change-storage-class">Change storage class</a></li>
+  <li><a href="#set-encryption" id="toc-set-encryption" class="nav-link" data-scroll-target="#set-encryption">Set encryption</a></li>
+  <li><a href="#network-acl-management" id="toc-network-acl-management" class="nav-link" data-scroll-target="#network-acl-management">Network ACL management</a></li>
+  <li><a href="#security-group-in-the-cli" id="toc-security-group-in-the-cli" class="nav-link" data-scroll-target="#security-group-in-the-cli">Security Group in the CLI</a></li>
+  <li><a href="#vpc-creation" id="toc-vpc-creation" class="nav-link" data-scroll-target="#vpc-creation">VPC creation</a></li>
+  <li><a href="#ec2-instances" id="toc-ec2-instances" class="nav-link" data-scroll-target="#ec2-instances">EC2 instances</a></li>
+  <li><a href="#rds-on-the-cli" id="toc-rds-on-the-cli" class="nav-link" data-scroll-target="#rds-on-the-cli">RDS on the CLI</a></li>
+  <li><a href="#iam-create-user" id="toc-iam-create-user" class="nav-link" data-scroll-target="#iam-create-user">IAM create user</a></li>
+  <li><a href="#iam-add-user-to-group" id="toc-iam-add-user-to-group" class="nav-link" data-scroll-target="#iam-add-user-to-group">IAM add user to group</a></li>
+  <li><a href="#iam-get-user-information" id="toc-iam-get-user-information" class="nav-link" data-scroll-target="#iam-get-user-information">IAM get user information</a></li>
+  <li><a href="#iam-list-groups-for-user" id="toc-iam-list-groups-for-user" class="nav-link" data-scroll-target="#iam-list-groups-for-user">IAM list groups for user</a></li>
+  <li><a href="#iam-crete-group" id="toc-iam-crete-group" class="nav-link" data-scroll-target="#iam-crete-group">IAM crete group</a></li>
+  <li><a href="#get-group" id="toc-get-group" class="nav-link" data-scroll-target="#get-group">get group</a></li>
+  <li><a href="#iam-add-user-to-group-1" id="toc-iam-add-user-to-group-1" class="nav-link" data-scroll-target="#iam-add-user-to-group-1">IAM add user to group</a></li>
+  <li><a href="#explore-costs-using-the-gui" id="toc-explore-costs-using-the-gui" class="nav-link" data-scroll-target="#explore-costs-using-the-gui">Explore costs using the GUI</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#aws-powershell-cli" id="toc-aws-powershell-cli" class="nav-link" data-scroll-target="#aws-powershell-cli">AWS PowerShell CLI</a>
+  <ul class="collapse">
+  <li><a href="#initialize-the-connection" id="toc-initialize-the-connection" class="nav-link" data-scroll-target="#initialize-the-connection">Initialize the connection</a></li>
+  <li><a href="#search-for-a-command" id="toc-search-for-a-command" class="nav-link" data-scroll-target="#search-for-a-command">Search for a command</a></li>
+  <li><a href="#create-a-bucket-1" id="toc-create-a-bucket-1" class="nav-link" data-scroll-target="#create-a-bucket-1">Create a bucket</a>
+  <ul class="collapse">
+  <li><a href="#list-buckets-1" id="toc-list-buckets-1" class="nav-link" data-scroll-target="#list-buckets-1">list buckets</a></li>
+  <li><a href="#upload-a-file" id="toc-upload-a-file" class="nav-link" data-scroll-target="#upload-a-file">upload a file</a></li>
+  <li><a href="#list-files-1" id="toc-list-files-1" class="nav-link" data-scroll-target="#list-files-1">list files</a></li>
+  <li><a href="#change-storage-class-1" id="toc-change-storage-class-1" class="nav-link" data-scroll-target="#change-storage-class-1">change storage class</a></li>
+  <li><a href="#set-encryption-1" id="toc-set-encryption-1" class="nav-link" data-scroll-target="#set-encryption-1">set encryption</a></li>
+  <li><a href="#security-group" id="toc-security-group" class="nav-link" data-scroll-target="#security-group">Security group</a></li>
+  <li><a href="#vpc-creation-1" id="toc-vpc-creation-1" class="nav-link" data-scroll-target="#vpc-creation-1">VPC creation</a></li>
+  <li><a href="#ec2-creation" id="toc-ec2-creation" class="nav-link" data-scroll-target="#ec2-creation">EC2 creation</a></li>
+  <li><a href="#get-status-rds-database" id="toc-get-status-rds-database" class="nav-link" data-scroll-target="#get-status-rds-database">Get Status RDS Database</a></li>
+  <li><a href="#start-rds-instancetype" id="toc-start-rds-instancetype" class="nav-link" data-scroll-target="#start-rds-instancetype">Start RDS InstanceType</a></li>
+  <li><a href="#iam-create-user-1" id="toc-iam-create-user-1" class="nav-link" data-scroll-target="#iam-create-user-1">IAM create user</a></li>
+  <li><a href="#get-user" id="toc-get-user" class="nav-link" data-scroll-target="#get-user">Get user</a></li>
+  <li><a href="#iam-add-user-to-group-2" id="toc-iam-add-user-to-group-2" class="nav-link" data-scroll-target="#iam-add-user-to-group-2">IAM add user to group</a></li>
+  <li><a href="#iam-get-group" id="toc-iam-get-group" class="nav-link" data-scroll-target="#iam-get-group">IAM get group</a></li>
+  <li><a href="#iam-crete-group-1" id="toc-iam-crete-group-1" class="nav-link" data-scroll-target="#iam-crete-group-1">IAM crete group</a></li>
+  <li><a href="#iam-get-group-policies" id="toc-iam-get-group-policies" class="nav-link" data-scroll-target="#iam-get-group-policies">IAM get group policies</a></li>
+  <li><a href="#explore-costs-using-powershell" id="toc-explore-costs-using-powershell" class="nav-link" data-scroll-target="#explore-costs-using-powershell">Explore costs using PowerShell</a></li>
+  </ul></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
+
+
+
+
+
+<section id="aws-commands-cheat-sheet" class="level1">
+<h1>AWS commands cheat sheet</h1>
+<section id="s3" class="level2">
+<h2 class="anchored" data-anchor-id="s3">S3</h2>
+<p>Max filesize upload in GUI 160GB.</p>
+<p>AWS CLI</p>
+</section>
+<section id="configure" class="level2">
+<h2 class="anchored" data-anchor-id="configure">Configure</h2>
+<pre class="shell"><code>aws configure</code></pre>
+</section>
+<section id="create-a-bucket" class="level2">
+<h2 class="anchored" data-anchor-id="create-a-bucket">Create a bucket</h2>
+<pre class="shell"><code>aws s3api create-bucket --bucket bucketName --region frankfurt --create-bucket-configuration LocationConstraint=frankfurt</code></pre>
+</section>
+<section id="list-buckets" class="level2">
+<h2 class="anchored" data-anchor-id="list-buckets">list buckets</h2>
+<pre class="shell"><code>aws s3api list-buckets --query "Buckets[].Name"</code></pre>
+</section>
+<section id="upload-files" class="level2">
+<h2 class="anchored" data-anchor-id="upload-files">upload files</h2>
+<pre class="shell"><code>aws s3 cp d:\localfile s3://bucketname --recursive --exclude "*" --include "*.txt"</code></pre>
+<section id="list-files" class="level3">
+<h3 class="anchored" data-anchor-id="list-files">list files</h3>
+<pre class="shell"><code>aws s3 ls s3://bucket</code></pre>
+</section>
+<section id="change-storage-class" class="level3">
+<h3 class="anchored" data-anchor-id="change-storage-class">Change storage class</h3>
+<pre class="shell"><code>aws s3 cp s3://bucketName  s3://bucketName  --storage-class GLACIER</code></pre>
+</section>
+<section id="set-encryption" class="level3">
+<h3 class="anchored" data-anchor-id="set-encryption">Set encryption</h3>
+<pre class="shell"><code>aws s3 cp s3://bucketName/file.txt s3://bucketName/file.txt --sse AES256</code></pre>
+<p>To apply to the entire bucket recursively</p>
+<pre class="shell"><code>aws s3 cp s3://bucketName/ s3://bucketName/ --recursive --sse AES256</code></pre>
+</section>
+<section id="network-acl-management" class="level3">
+<h3 class="anchored" data-anchor-id="network-acl-management">Network ACL management</h3>
+<pre class="shell"><code>aws ec2 describe-vpcs --output table
+
+aws ec2 create-network-acl --vpc-id vpc-12312321</code></pre>
+<p>To give it a name</p>
+<pre class="shell"><code>aws ec2 create-tags --resources acl-asdasd --tags Key=Name,Value=NetworkACL1</code></pre>
+<p>to create a network rule:</p>
+<pre class="shell"><code>aws ec2 create-network-acl-entry --network-acl-id acl-afdadf --ingress --rule-number 100 --protocol tcp --port-range From=22,To=22 --cidr-block 0.0.0.0/0 --rule-action allow</code></pre>
+</section>
+<section id="security-group-in-the-cli" class="level3">
+<h3 class="anchored" data-anchor-id="security-group-in-the-cli">Security Group in the CLI</h3>
+<p>Get the vpc ID</p>
+<pre class="shell"><code>aws ec2 create-security-group --group-name SecurityGroup1 --description "Security Group" --vpc-id vpc-asdasd</code></pre>
+<p>we will get the group id</p>
+<pre class="shell"><code>aws ec2 describe-security-groups --output table</code></pre>
+<p>Tag the security group</p>
+<pre class="shell"><code>aws ec2 create-tags --resources sg-asdfasdfasdf --tags Key=Name,Value=SecGroup1
+
+aws ec2 authorize-security-group-ingress --group-id sg-asdfasdf --protocol tcp --port 3380 --cidr 100.11.11.0/24</code></pre>
+</section>
+<section id="vpc-creation" class="level3">
+<h3 class="anchored" data-anchor-id="vpc-creation">VPC creation</h3>
+<pre class="shell"><code>aws ec2 create-vpc --cidr-block 12.0.0.0/16</code></pre>
+<p>Get the vpc id:</p>
+<pre class="shell"><code>aws ec2 describe-vpcs</code></pre>
+<p>Add tags</p>
+<pre class="shell"><code>aws ec2 create-tags --resources vpc-idididid --tags Key=Name,Value=VPC2
+
+aws ec2 create-subnet --vpc-id vpc-001010101 --cidr-block 12.0.1.0/24</code></pre>
+<p>Add tags to the subnet:</p>
+<pre class="shell"><code>aws ec2 create-tags --resources subnet-idididid --tags Key=Name,Value=Subnet2</code></pre>
+</section>
+<section id="ec2-instances" class="level3">
+<h3 class="anchored" data-anchor-id="ec2-instances">EC2 instances</h3>
+<p>We need to get the id of the AMI first</p>
+<pre class="shell"><code>aws ec2 run-instances --image-id ami-asdasda --count 1 --instance-type t2.micro --key-name Keypair1 --security-groups-ids sg-asdfas --subnet-id subnet-asdasd</code></pre>
+<p>to update the name, we can use the tags.</p>
+</section>
+<section id="rds-on-the-cli" class="level3">
+<h3 class="anchored" data-anchor-id="rds-on-the-cli">RDS on the CLI</h3>
+<pre class="shell"><code>aws rds help
+
+aws rds describe-db-instance --output table | more
+
+aws rds start-db-instance --db-instance-identifier database-1</code></pre>
+<p>To see the current status we can run the previous command</p>
+</section>
+<section id="iam-create-user" class="level3">
+<h3 class="anchored" data-anchor-id="iam-create-user">IAM create user</h3>
+<pre class="shell"><code>aws create-user --user-name JGold</code></pre>
+</section>
+<section id="iam-add-user-to-group" class="level3">
+<h3 class="anchored" data-anchor-id="iam-add-user-to-group">IAM add user to group</h3>
+<pre class="shell"><code>aws iam add-user-to-group --user-name JGold ---group-name Group1</code></pre>
+</section>
+<section id="iam-get-user-information" class="level3">
+<h3 class="anchored" data-anchor-id="iam-get-user-information">IAM get user information</h3>
+<pre class="shell"><code>aws iam get-user //For your own user
+aws iam get-user --user-name JGold</code></pre>
+</section>
+<section id="iam-list-groups-for-user" class="level3">
+<h3 class="anchored" data-anchor-id="iam-list-groups-for-user">IAM list groups for user</h3>
+<pre class="shell"><code>aws iam list-groups-for-user --user-name JGold</code></pre>
+</section>
+<section id="iam-crete-group" class="level3">
+<h3 class="anchored" data-anchor-id="iam-crete-group">IAM crete group</h3>
+<pre class="shell"><code>aws iam create-group --group-name Group4</code></pre>
+</section>
+<section id="get-group" class="level3">
+<h3 class="anchored" data-anchor-id="get-group">get group</h3>
+<pre class="shell"><code>aws iam get-group --group-name Group4</code></pre>
+</section>
+<section id="iam-add-user-to-group-1" class="level3">
+<h3 class="anchored" data-anchor-id="iam-add-user-to-group-1">IAM add user to group</h3>
+<pre class="shell"><code>aws iam add-user-to-group --user-name JGold --group-name Group4</code></pre>
+</section>
+<section id="explore-costs-using-the-gui" class="level3">
+<h3 class="anchored" data-anchor-id="explore-costs-using-the-gui">Explore costs using the GUI</h3>
+<p>We have the following config file:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span> <span class="dt">"Dimensions"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>    <span class="dt">"Key"</span> <span class="fu">:</span> <span class="st">"SERVICE"</span><span class="fu">,</span></span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>     <span class="dt">"Values"</span><span class="fu">:</span> <span class="ot">[</span> <span class="st">"Amazon Elastic Compute Cloud - Compute"</span><span class="ot">]</span></span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>     <span class="fu">}</span></span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="shell"><code>aws ce get-cost-and-usage --time-period Start=2019-09-01,End=2019-12-01 
+--granularity MONTHLY --metrics "BlendedCost" "UnblendedCost" "UsageQuantity" 
+--group-by Type=DIMENSION,Key=SERVICE Type=TAG,Key=Environment 
+--filter file://aws_cost_filter.json --output table</code></pre>
+</section>
+</section>
+</section>
+<section id="aws-powershell-cli" class="level1">
+<h1>AWS PowerShell CLI</h1>
+<section id="initialize-the-connection" class="level2">
+<h2 class="anchored" data-anchor-id="initialize-the-connection">Initialize the connection</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb30"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>initialize-awsdefaults <span class="op">-</span>region us-east-1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="search-for-a-command" class="level2">
+<h2 class="anchored" data-anchor-id="search-for-a-command">Search for a command</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb31"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Get-Command</span> <span class="op">*</span>s3b<span class="op">*</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="create-a-bucket-1" class="level2">
+<h2 class="anchored" data-anchor-id="create-a-bucket-1">Create a bucket</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb32"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>New-S3Bucket <span class="op">-</span>BucketName pp <span class="op">-</span>Region us-west-2</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="list-buckets-1" class="level3">
+<h3 class="anchored" data-anchor-id="list-buckets-1">list buckets</h3>
+<p>`<code>powershell Get-S3Bucket</code></p>
+</section>
+<section id="upload-a-file" class="level3">
+<h3 class="anchored" data-anchor-id="upload-a-file">upload a file</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb33"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>Write-S3Object <span class="op">-</span>BucketName name <span class="op">-</span>File filename <span class="op">-</span>Key localfile <span class="op">-</span>CannedACLName Private</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="list-files-1" class="level3">
+<h3 class="anchored" data-anchor-id="list-files-1">list files</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb34"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>Get-S3Object <span class="op">-</span>BucketName name <span class="op">-</span>Key parentFolder</span>
+<span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb34-3"><a href="#cb34-3" aria-hidden="true" tabindex="-1"></a>Get-S3Object <span class="op">-</span>BucketName name <span class="op">-</span>Key parentFolder <span class="op">|</span> <span class="fu">select</span> Key</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="change-storage-class-1" class="level3">
+<h3 class="anchored" data-anchor-id="change-storage-class-1">change storage class</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb35"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>Copy-S3Object <span class="op">-</span>BucketName bucket <span class="op">-</span>Key file<span class="op">.</span><span class="fu">txt</span> <span class="op">-</span>DestinationKey file<span class="op">.</span><span class="fu">txt</span> <span class="op">-</span>StorageClass GLACIER</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="set-encryption-1" class="level3">
+<h3 class="anchored" data-anchor-id="set-encryption-1">set encryption</h3>
+<p>This rule add encryption for new items in the bucket but do not change</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb36"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>Set-S3BucketEncryption <span class="op">-</span>BucketName bucketName <span class="op">-</span>ServerSideEncryptionConfiguration_ServerSideEnctryptionRule @<span class="op">{</span>ServerSideEncryptionByDefault<span class="op">=</span>@<span class="op">{</span>ServerSideEncryptionAlgorithm<span class="op">=</span><span class="st">"AES256"</span><span class="op">}}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>` ### Network ACL in Powershell</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb37"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>Get-EC2VPC</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>to get the VPC ID</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb38"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>New-EC2NetworkAcl <span class="op">-</span>VpcId vpc-asdasd</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>to get the network ACL ID</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb39"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>New-EC2Tag <span class="op">-</span>ResourceId acl-asdasd <span class="op">-</span>Tag @<span class="op">{</span>Key<span class="op">=</span><span class="st">"Name"</span><span class="op">;</span>Value<span class="op">=</span><span class="st">"NetworkACL4"</span><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>to add traffic:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb40"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>New-EC2NetworkAclEntry <span class="op">-</span>NetworkAclId acl-sfsdf <span class="op">-</span>Egress <span class="va">$false</span> <span class="op">-</span>RuleNumner <span class="dv">100</span> <span class="op">-</span>Protocol <span class="dv">6</span> <span class="op">-</span>PortRange_From <span class="dv">443</span> <span class="op">-</span>PortRange_To <span class="dv">443</span> CidrBlock <span class="dv">199.111</span><span class="op">.</span><span class="dv">111.111</span><span class="op">/</span><span class="dv">24</span> <span class="op">-</span>RuleAction allow</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Note: - protocol 6 is for TCP - 70 is for UDP - 1 for ICMP</p>
+</section>
+<section id="security-group" class="level3">
+<h3 class="anchored" data-anchor-id="security-group">Security group</h3>
+<ul>
+<li>Get the vpc ID</li>
+<li>Create the security group</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb41"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>New-EC2SecurityGroup <span class="op">-</span>GroupName secgroupname <span class="op">-</span>Description <span class="st">"DEscription"</span> <span class="op">-</span>VpcId vpc-asdfasdf</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>It returns a sec group id</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb42"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>New-EC2Tag <span class="op">-</span>ResourceId sg-asfdasdf <span class="op">-</span>Tag @<span class="op">{</span>Key<span class="op">=</span><span class="st">"Name"</span><span class="op">;</span>Value<span class="op">=</span><span class="st">"SecurityGroup3"</span><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To create a rule:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb43"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="va">$rule1</span> <span class="op">=</span> @<span class="op">{</span>IPProtocol<span class="op">=</span><span class="st">"tcp"</span><span class="op">;</span>FromPort<span class="op">=</span><span class="st">"22"</span><span class="op">;</span>ToPort<span class="op">=</span><span class="st">"22"</span><span class="op">;</span>IpRanges<span class="op">=</span><span class="st">"199.11.11.0/24"</span><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To apply</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb44"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>Grant-EC2SecurityGroupIngress <span class="op">-</span>GroupId sg-fasfd <span class="op">-</span>IpPermission <span class="va">$rule1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="vpc-creation-1" class="level3">
+<h3 class="anchored" data-anchor-id="vpc-creation-1">VPC creation</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb45"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>New-EC2VPC <span class="op">-</span>CidrBlock <span class="dv">13.0</span><span class="op">.</span><span class="dv">0.0</span><span class="op">/</span><span class="dv">16</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Give a name with the tags:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb46"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>New-EC2Tag <span class="op">-</span>ResourceId vpc-asdasd <span class="op">-</span>Tag @<span class="op">{</span>Key<span class="op">=</span><span class="st">"Name"</span><span class="op">;</span>Value<span class="op">=</span><span class="st">"VPC3"</span><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Create a subnet:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb47"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a>New-EC2Subnet <span class="op">-</span>VpcId vpc-asda <span class="op">-</span>CidrBlock <span class="dv">13.0</span><span class="op">.</span><span class="dv">1.0</span><span class="op">/</span><span class="dv">24</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Give a name to the subnet</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb48"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a>New-EC2Tag <span class="op">-</span>ResourceId subnet-asdasd <span class="op">-</span>Tag @<span class="op">{</span>Key<span class="op">=</span><span class="st">"Name"</span><span class="op">;</span>Value<span class="op">=</span><span class="st">"subnet21"</span><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="ec2-creation" class="level3">
+<h3 class="anchored" data-anchor-id="ec2-creation">EC2 creation</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb49"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a>New-EC2Instance <span class="op">-</span>ImageId ami-asdfasdf <span class="op">-</span>MinCount <span class="dv">1</span> <span class="op">-</span>MaxCount <span class="dv">1</span> <span class="op">-</span>KeyName KeyPair1 <span class="op">-</span>SecurityGroupId sg-asdf <span class="op">-</span>InstanceType m1<span class="op">.</span><span class="fu">small</span> <span class="op">-</span>SubnetId subnet-asfas</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Add a tag to add a name.</p>
+</section>
+<section id="get-status-rds-database" class="level3">
+<h3 class="anchored" data-anchor-id="get-status-rds-database">Get Status RDS Database</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb50"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a>Get-RDSDBInstance</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To do a selection</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb51"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>Get-RFSDBInstance <span class="op">|</span> <span class="fu">select</span> engine<span class="op">,</span>dbinstancestatus</span>
+<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb51-3"><a href="#cb51-3" aria-hidden="true" tabindex="-1"></a>Get-RFSDBInstance <span class="op">|</span> <span class="fu">select</span> DBInstanceIdentifier<span class="op">,</span>Engine<span class="op">,</span>EngineVersion <span class="op">|</span> <span class="fu">where-object</span> <span class="op">{</span><span class="va">$_</span><span class="op">.</span><span class="fu">Engine</span> <span class="op">-like</span> <span class="st">"*mysql*"</span><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="start-rds-instancetype" class="level3">
+<h3 class="anchored" data-anchor-id="start-rds-instancetype">Start RDS InstanceType</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb52"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a>Start-RDSDBInstance </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="iam-create-user-1" class="level3">
+<h3 class="anchored" data-anchor-id="iam-create-user-1">IAM create user</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb53"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>New-IAMUser <span class="op">-</span>UserName MBishop</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="get-user" class="level3">
+<h3 class="anchored" data-anchor-id="get-user">Get user</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb54"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a>Get-IAMUser</span>
+<span id="cb54-2"><a href="#cb54-2" aria-hidden="true" tabindex="-1"></a>Get-IAMUer <span class="op">-</span>Username MBishop</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="iam-add-user-to-group-2" class="level3">
+<h3 class="anchored" data-anchor-id="iam-add-user-to-group-2">IAM add user to group</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb55"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a>Add-IAMUserToGroup <span class="op">-</span>UserName MBishop <span class="op">-</span>GroupName Group1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="iam-get-group" class="level3">
+<h3 class="anchored" data-anchor-id="iam-get-group">IAM get group</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb56"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a>Get-AIMGroup <span class="op">-</span>GroupName Group1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="iam-crete-group-1" class="level3">
+<h3 class="anchored" data-anchor-id="iam-crete-group-1">IAM crete group</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb57"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a>New-IAMGroup <span class="op">-</span>GroupName Group2</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="iam-get-group-policies" class="level3">
+<h3 class="anchored" data-anchor-id="iam-get-group-policies">IAM get group policies</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb58"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a>Get-IAMGroupPolicies <span class="op">-</span>GroupName Group1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The attched group policies can be obtain here:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb59"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a>Get-IAMattachedgrouppolicies <span class="op">-</span>groupname Group1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="explore-costs-using-powershell" class="level3">
+<h3 class="anchored" data-anchor-id="explore-costs-using-powershell">Explore costs using PowerShell</h3>
+<ul>
+<li>first, define a time interval:</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb60"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb60-1"><a href="#cb60-1" aria-hidden="true" tabindex="-1"></a> <span class="va">$interval</span> <span class="op">=</span> <span class="fu">New-Object</span> Amazon<span class="op">.</span><span class="fu">CostExplorer</span><span class="op">.</span><span class="fu">Model</span><span class="op">.</span><span class="fu">DateInterval</span></span>
+<span id="cb60-2"><a href="#cb60-2" aria-hidden="true" tabindex="-1"></a> <span class="va">$interval</span><span class="op">.</span><span class="fu">Start</span> <span class="op">=</span> <span class="fu">Get-Date</span> <span class="op">(</span><span class="fu">Get-Date</span><span class="op">).</span><span class="fu">AddDays</span><span class="op">(-</span><span class="dv">30</span><span class="op">)</span> <span class="op">-</span>Format <span class="st">'yyyy-MM-dd'</span></span>
+<span id="cb60-3"><a href="#cb60-3" aria-hidden="true" tabindex="-1"></a> <span class="va">$interval</span><span class="op">.</span><span class="fu">End</span> <span class="op">=</span> <span class="fu">Get-Date</span> <span class="op">-</span>Format <span class="st">'yyyy-MM-dd'</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>to get the cost:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb61"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a> <span class="va">$costusage</span> <span class="op">=</span> get-cecostusage <span class="op">-</span>granularity monthly <span class="op">-</span>timeperiod <span class="va">$interval</span> <span class="op">-</span>metric BlendedCost</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To check the values:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb62"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a> <span class="va">$costusage</span><span class="op">.</span><span class="fu">resultsbytime</span><span class="op">.</span><span class="fu">total</span><span class="op">.</span><span class="fu">values</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+
+
+</section>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/jpons\.es");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© José Enrique Pons</p>
+</div>   
+    <div class="nav-footer-center">
+
+<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/politeles/">
+      <i class="bi bi-linkedin" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/politeles">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

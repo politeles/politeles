@@ -1,251 +1,275 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://politeles.github.io/politeles/posts/music/la_sonata_primavera.html</loc>
-    <lastmod>2023-07-26T18:19:45.667Z</lastmod>
+    <loc>https://jpons.es/notes.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/music/debussy_petite_suite.html</loc>
-    <lastmod>2023-07-26T18:19:43.492Z</lastmod>
+    <loc>https://jpons.es/articles.html</loc>
+    <lastmod>2026-11-29T15:48:35.239Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/music/chopin_piano_concerto_2.html</loc>
-    <lastmod>2023-07-26T18:19:41.701Z</lastmod>
+    <loc>https://jpons.es/index.html</loc>
+    <lastmod>2026-11-29T15:48:35.239Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2023-07-08 Migration fastpages to Quarto.html</loc>
-    <lastmod>2023-07-26T18:19:40.381Z</lastmod>
+    <loc>https://jpons.es/notes/2015-06-08-short-administration-guide-for-passenger.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2023-07-05-using-ai-for-programming.html</loc>
-    <lastmod>2023-07-26T18:19:39.308Z</lastmod>
+    <loc>https://jpons.es/notes/2022-02-12-Fulltext-search-Firestore-with-Algolia.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2023-06-03_utf8_conversion.html</loc>
-    <lastmod>2023-07-26T18:19:38.479Z</lastmod>
+    <loc>https://jpons.es/notes/2021-03-08-vim.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2023-02-27-Hugo handle odd.html</loc>
-    <lastmod>2023-07-26T18:19:37.466Z</lastmod>
+    <loc>https://jpons.es/notes/2021-03-01-webex-teams.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2022-12-03 Linux commands cheat sheet.html</loc>
-    <lastmod>2023-07-26T18:19:36.726Z</lastmod>
+    <loc>https://jpons.es/notes/2021-03-26-mongodb-commands.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2022-11-05-kubernetes-cheat-sheet.html</loc>
-    <lastmod>2023-07-26T18:19:35.859Z</lastmod>
+    <loc>https://jpons.es/notes/2015-08-24-firsts-steps-with-mongodb-mongoose.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2022-07-18-firebase-emulators-cheat-sheet.html</loc>
-    <lastmod>2023-07-26T18:19:34.981Z</lastmod>
+    <loc>https://jpons.es/notes/2023-05-25-Reusing-docker-desktop.html</loc>
+    <lastmod>2026-11-29T15:48:35.260Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2022-02-12-Fulltext search Firestore with Algolia.html</loc>
-    <lastmod>2023-07-26T18:19:33.858Z</lastmod>
+    <loc>https://jpons.es/notes/2015-05-06-how-to-create-and-modify-admin-users-in-mongo-db.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-03-29-export-knowledge-base-koreai.html</loc>
-    <lastmod>2023-07-26T18:19:32.385Z</lastmod>
+    <loc>https://jpons.es/notes/2021-02-20-export-excel-to-csv-in-python.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-03-15-curl.html</loc>
-    <lastmod>2023-07-26T18:19:31.466Z</lastmod>
+    <loc>https://jpons.es/notes/2016-08-26-read-write-contacts-sim-mobile-card.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-03-01-webex-teams.html</loc>
-    <lastmod>2023-07-26T18:19:30.517Z</lastmod>
+    <loc>https://jpons.es/notes/2016-06-08-big-data-lab.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-02-15-set-proxy-in-conda.html</loc>
-    <lastmod>2023-07-26T18:19:29.504Z</lastmod>
+    <loc>https://jpons.es/notes/2022-12-16-Kubernetes-cheat-sheet.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-01-30-ssh-check-bits.html</loc>
-    <lastmod>2023-07-26T18:19:28.313Z</lastmod>
+    <loc>https://jpons.es/notes/2015-05-25-more-on-operations-with-folders-on-linux-and-windows.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2020-08-15-log-rotation.html</loc>
-    <lastmod>2023-07-26T18:19:27.178Z</lastmod>
+    <loc>https://jpons.es/notes/2015-02-07-handle-mysql-user-permissions.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-09-10-getting-started-ubuntu-14-04-lts.html</loc>
-    <lastmod>2023-07-26T18:19:26.236Z</lastmod>
+    <loc>https://jpons.es/notes/2023-07-06-elk-docker-kubernetes-for-windows.html</loc>
+    <lastmod>2026-11-29T15:48:35.260Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-08-30-testing-pam-service-authentication.html</loc>
-    <lastmod>2023-07-26T18:19:25.081Z</lastmod>
+    <loc>https://jpons.es/notes/2022-12-02-Installing-kubernetes-in-Virtual-Box.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-07-26-upload-download-files-ftps-c.html</loc>
-    <lastmod>2023-07-26T18:19:24.139Z</lastmod>
+    <loc>https://jpons.es/notes/2015-05-08-configure-logging-c-project-visual-studio.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-06-08-big-data-lab.html</loc>
-    <lastmod>2023-07-26T18:19:23.223Z</lastmod>
+    <loc>https://jpons.es/notes/2020-12-15-create-cli-for-python.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-02-19-compass-not-running-with-grunt-on-windows-7.html</loc>
-    <lastmod>2023-07-26T18:19:22.182Z</lastmod>
+    <loc>https://jpons.es/notes/2016-07-26-upload-download-files-ftps-c.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-08-26-problems-when-using-webservice-from-javascript-cors.html</loc>
-    <lastmod>2023-07-26T18:19:21.190Z</lastmod>
+    <loc>https://jpons.es/notes/2022-11-05-kubernetes-cheat-sheet.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-08-24-firsts-steps-with-mongodb-mongoose.html</loc>
-    <lastmod>2023-07-26T18:19:20.224Z</lastmod>
+    <loc>https://jpons.es/notes/2021-02-15-set-proxy-in-conda.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-06-15-indexing-a-website-using-javascript-search-engine.html</loc>
-    <lastmod>2023-07-26T18:19:18.993Z</lastmod>
+    <loc>https://jpons.es/notes/2023-06-04-upgrade-composer.html</loc>
+    <lastmod>2026-11-29T15:48:35.260Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-06-08-scripting-with-python.html</loc>
-    <lastmod>2023-07-26T18:19:18.006Z</lastmod>
+    <loc>https://jpons.es/notes/2021-01-30-ssh-check-bits.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-06-08-index_database.html</loc>
-    <lastmod>2023-07-26T18:19:17.237Z</lastmod>
+    <loc>https://jpons.es/notes/2022-07-15-Convert-heic-to-jpg-in-windows.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-05-11-working-dates-java.html</loc>
-    <lastmod>2023-07-26T18:19:16.223Z</lastmod>
+    <loc>https://jpons.es/notes/2021-03-15-curl.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-05-07-how-to-automate-folder-creation-and-folders-structure-creation-on-windows.html</loc>
-    <lastmod>2023-07-26T18:19:15.360Z</lastmod>
+    <loc>https://jpons.es/notes/2015-06-08-scripting-with-python.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-05-06-how-to-create-and-modify-admin-users-in-mongo-db.html</loc>
-    <lastmod>2023-07-26T18:19:14.303Z</lastmod>
+    <loc>https://jpons.es/music/il_pagliacci.html</loc>
+    <lastmod>2026-11-29T15:48:35.240Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/index.html</loc>
-    <lastmod>2023-07-26T18:19:13.216Z</lastmod>
+    <loc>https://jpons.es/music/la_sonata_primavera.html</loc>
+    <lastmod>2026-11-29T15:48:35.240Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/about.html</loc>
-    <lastmod>2023-07-26T18:19:08.533Z</lastmod>
+    <loc>https://jpons.es/music/chopin_piano_concerto_2.html</loc>
+    <lastmod>2026-11-29T15:48:35.240Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-02-07-handle mysql user permissions.html</loc>
-    <lastmod>2023-07-26T18:19:13.622Z</lastmod>
+    <loc>https://jpons.es/posts/2023-07-05-using-ai-for-programming.html</loc>
+    <lastmod>2026-11-29T15:48:35.271Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-05-07-create_folders structures.html</loc>
-    <lastmod>2023-07-26T18:19:14.864Z</lastmod>
+    <loc>https://jpons.es/about.html</loc>
+    <lastmod>2026-11-29T15:48:35.239Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-05-08-configure-logging-c-project-visual-studio.html</loc>
-    <lastmod>2023-07-26T18:19:15.818Z</lastmod>
+    <loc>https://jpons.es/music.html</loc>
+    <lastmod>2026-11-29T15:48:35.239Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-05-25-more-on-operations-with-folders-on-linux-and-windows.html</loc>
-    <lastmod>2023-07-26T18:19:16.809Z</lastmod>
+    <loc>https://jpons.es/posts/2025-07-16-HuggingFaceAgentsCertification.html</loc>
+    <lastmod>2026-11-29T15:48:35.271Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-06-08-interfacecheck.html</loc>
-    <lastmod>2023-07-26T18:19:17.623Z</lastmod>
+    <loc>https://jpons.es/posts/2023-09-15-Serverless-db.html</loc>
+    <lastmod>2026-11-29T15:48:35.271Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-06-08-short-administration-guide-for-passenger.html</loc>
-    <lastmod>2023-07-26T18:19:18.574Z</lastmod>
+    <loc>https://jpons.es/music/concierto_violin_tchaikovsky.html</loc>
+    <lastmod>2026-11-29T15:48:35.240Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-08-22-install-mongodb-3-0-on-windows.html</loc>
-    <lastmod>2023-07-26T18:19:19.567Z</lastmod>
+    <loc>https://jpons.es/music/debussy_petite_suite.html</loc>
+    <lastmod>2026-11-29T15:48:35.240Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-08-25-using-git-as-scm-and-exclude-configuration-files.html</loc>
-    <lastmod>2023-07-26T18:19:20.784Z</lastmod>
+    <loc>https://jpons.es/notes/2015-08-25-using-git-as-scm-and-exclude-configuration-files.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2015-09-25-javascript.html</loc>
-    <lastmod>2023-07-26T18:19:21.594Z</lastmod>
+    <loc>https://jpons.es/notes/2017-01-03-installing-caffe-in-ubuntu-16-04.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-05-28-install-java-development-tools-8-on-ubuntu-linux-14-04.html</loc>
-    <lastmod>2023-07-26T18:19:22.783Z</lastmod>
+    <loc>https://jpons.es/notes/2015-05-07-create-folders-structures.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-06-08-ssh-authentication-with-keys.html</loc>
-    <lastmod>2023-07-26T18:19:23.786Z</lastmod>
+    <loc>https://jpons.es/notes/2016-06-08-ssh-authentication-with-keys.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-08-26-read-write-contacts-sim-mobile-card.html</loc>
-    <lastmod>2023-07-26T18:19:24.510Z</lastmod>
+    <loc>https://jpons.es/notes/2022-12-03-Linux-commands-cheat-sheet.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2016-09-05-Create-an-SSL-certificate-with-openSSL.html</loc>
-    <lastmod>2023-07-26T18:19:25.632Z</lastmod>
+    <loc>https://jpons.es/notes/2023-02-27-Hugo-handle-odd.html</loc>
+    <lastmod>2026-11-29T15:48:35.260Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2017-01-03-installing-caffe-in-ubuntu-16-04.html</loc>
-    <lastmod>2023-07-26T18:19:26.809Z</lastmod>
+    <loc>https://jpons.es/notes/2022-07-20-Hugo-templates.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2020-12-15-create-cli-for-python.html</loc>
-    <lastmod>2023-07-26T18:19:27.755Z</lastmod>
+    <loc>https://jpons.es/notes/2015-05-07-how-to-automate-folder-creation-and-folders-structure-creation-on-windows.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-02-05-troubleshooting-webservice-time.html</loc>
-    <lastmod>2023-07-26T18:19:28.910Z</lastmod>
+    <loc>https://jpons.es/notes/2015-09-25-javascript.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-02-20-export-excel-to-csv-in-python.html</loc>
-    <lastmod>2023-07-26T18:19:29.905Z</lastmod>
+    <loc>https://jpons.es/notes/2016-09-05-Create-an-SSL-certificate-with-openSSL.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-03-08-vim.html</loc>
-    <lastmod>2023-07-26T18:19:30.909Z</lastmod>
+    <loc>https://jpons.es/notes/2016-08-30-testing-pam-service-authentication.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-03-26-mongodb-commands.html</loc>
-    <lastmod>2023-07-26T18:19:32.013Z</lastmod>
+    <loc>https://jpons.es/notes/2016-05-28-install-java-development-tools-8-on-ubuntu-linux-14-04.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2021-12-23-CLI cheat sheet.html</loc>
-    <lastmod>2023-07-26T18:19:33.143Z</lastmod>
+    <loc>https://jpons.es/notes/2020-08-15-log-rotation.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2022-07-15-Convert heic to jpg in windows.html</loc>
-    <lastmod>2023-07-26T18:19:34.431Z</lastmod>
+    <loc>https://jpons.es/notes/2015-08-22-install-mongodb-3-0-on-windows.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2022-07-20-Hugo templates.html</loc>
-    <lastmod>2023-07-26T18:19:35.350Z</lastmod>
+    <loc>https://jpons.es/notes/2023-06-03-utf8-conversion.html</loc>
+    <lastmod>2026-11-29T15:48:35.260Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2022-12-02 Installing kubernetes in Virtual Box.html</loc>
-    <lastmod>2023-07-26T18:19:36.306Z</lastmod>
+    <loc>https://jpons.es/notes/2015-06-08-index-database.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2022-12-16 Kubernetes cheat sheet.html</loc>
-    <lastmod>2023-07-26T18:19:37.107Z</lastmod>
+    <loc>https://jpons.es/notes/2022-07-18-firebase-emulators-cheat-sheet.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2023-05-25- Reusing docker desktop.html</loc>
-    <lastmod>2023-07-26T18:19:38.079Z</lastmod>
+    <loc>https://jpons.es/notes/2016-09-10-getting-started-ubuntu-14-04-lts.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2023-06-04_upgrade_composer.html</loc>
-    <lastmod>2023-07-26T18:19:38.858Z</lastmod>
+    <loc>https://jpons.es/notes/2015-06-15-indexing-a-website-using-javascript-search-engine.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2023-07-06-elk-docker-kubernetes-for-windows.html</loc>
-    <lastmod>2023-07-26T18:19:39.953Z</lastmod>
+    <loc>https://jpons.es/notes/2021-12-23-CLI-cheat-sheet.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/2023-09-15-Serverless-db.html</loc>
-    <lastmod>2023-07-26T18:19:40.823Z</lastmod>
+    <loc>https://jpons.es/notes/2021-02-05-troubleshooting-webservice-time.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/music/concierto_violin_tchaikovsky.html</loc>
-    <lastmod>2023-07-26T18:19:43.001Z</lastmod>
+    <loc>https://jpons.es/notes/2015-08-26-problems-when-using-webservice-from-javascript-cors.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://politeles.github.io/politeles/posts/music/il_pagliacci.html</loc>
-    <lastmod>2023-07-26T18:19:43.905Z</lastmod>
+    <loc>https://jpons.es/notes/2015-06-08-interfacecheck.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jpons.es/notes/2021-03-29-export-knowledge-base-koreai.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jpons.es/notes/2015-05-11-working-dates-java.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jpons.es/notes/2023-07-08-Migration-fastpages-to-Quarto.html</loc>
+    <lastmod>2026-11-29T15:48:35.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jpons.es/notes/2016-02-19-compass-not-running-with-grunt-on-windows-7.html</loc>
+    <lastmod>2026-11-29T15:48:35.259Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jpons.es/projects.html</loc>
+    <lastmod>2026-11-29T15:48:35.271Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jpons.es/talks.html</loc>
+    <lastmod>2026-11-29T15:48:35.271Z</lastmod>
   </url>
 </urlset>
