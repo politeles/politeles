@@ -9,7 +9,18 @@ title-block-banner: true
 | Year | Event | Talk |
 |------|-------|------|
 | 2026 | IEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada | Tutorial 3: engineering and reliability of multi-agent systems |
-| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | Bipolar fuzzy querying of temporal databases |
+| 2013 | Flexible Query Answering Systems (FQAS 2013) | Bipolar Querying of Valid-Time Intervals Subject to Uncertainty |
+| 2013 | European Society for Fuzzy Logic and Technology (EUSFLAT 2013), Milan | A Comparison of Approaches to Model Uncertainty in Time Intervals |
+| 2012 | Information Processing and Management of Uncertainty (IPMU 2012) | A Possibilistic Valid-Time Model |
+| 2012 | Information Processing and Management of Uncertainty (IPMU 2012) | Evaluating Possibilistic Valid-Time Queries |
+| 2012 | 2nd World Conference on Soft Computing | Visualising and Handling Uncertain Time Intervals in a Two-dimensional Triangular Space |
+| 2012 | IADIS International Conference Information Systems | Uses of Fuzzy Temporal Databases on Information Systems |
+| 2012 | Congreso Español sobre Tecnologías y Lógica Fuzzy (ESTYLF 2012), Valladolid | Possibilistic Evaluation of Fuzzy Temporal Intervals |
+| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | Bipolar Fuzzy Querying of Temporal Databases |
+| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | Generalised Fuzzy Types and Querying: Implementation within the Hibernate Framework |
+| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | A Fuzzy Valid-Time Model for Relational Databases within the Hibernate Framework |
+| 2011 | IADIS International Conference Information Systems | An Open Source Framework for Fuzzy Representation and Querying in Fuzzy Databases |
+| 2011 | Jornadas Andaluzas de Informática 2011 | Consultas bipolares en bases de datos temporales: aplicación en bases de datos con datos históricos |
 
 <!-- TODO: add links to slides or recordings when they can be published. -->
 
