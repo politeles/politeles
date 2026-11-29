@@ -18,7 +18,7 @@
     "href": "index.html",
     "title": "José Enrique Pons",
     "section": "",
-    "text": "I’m an Expert Architect at NTT DATA, with 20 years spanning development, operations and enterprise architecture in Spain, Belgium and Germany. Before the current AI wave I earned a PhD in Computer Science, working on fuzzy temporal databases at the University of Granada and Ghent University.\nThis site collects what I research and build: long-form articles on agentic AI and architecture, technical notes I keep for myself, talks and papers, and some writing on music. More about me."
+    "text": "I’m an Expert Architect at NTT DATA, with 20 years spanning development, operations and enterprise architecture in Spain, Belgium and Germany. Before the current AI wave I earned a joint PhD from Ghent University and the University of Granada, working on fuzzy temporal databases.\nThis site collects what I research and build: long-form articles on agentic AI and architecture, technical notes I keep for myself, talks and papers, and some writing on music. More about me."
   },
   {
     "objectID": "index.html#latest-articles",
@@ -830,7 +830,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I’m an enterprise architect with 20 years of experience, from systems administration and DevOps to leading technology strategy for international organisations. Today I design how large enterprises adopt generative and agentic AI in a way that is secure, governed and production-ready.\nAt NTT DATA I work as an Expert Architect on agentic AI for financial services: governance of agents and coding assistants, integration of enterprise capabilities through MCP, security for AI platforms, and AI across the software development lifecycle. Before that, as Lead Enterprise Architect at T-Systems in Frankfurt, I owned technology, MLOps and cloud strategy, and rolled out Kore.ai as the standard virtual-assistant platform. Earlier I was an enterprise architect and DevOps engineer at NGA Human Resources in Brussels. In 2022–2023 I founded an AI-powered edtech startup and built its product end to end.\nI like to ride the architect elevator: from the executive decision down to Kubernetes, certificates and pipelines. I also enjoy mentoring and helping colleagues grow.\nI trained as a researcher. I hold a PhD in Computer Science and Artificial Intelligence from the University of Granada and a PhD from Ghent University, both on modelling and querying imprecise temporal information in databases. In 2026 I gave a tutorial on engineering reliable multi-agent systems at IEEE CAI. See Talks & Papers.\n\nI’m also a violinist and play in the string quartet Tres Más Uno: YouTube · Instagram.\nThe best way to reach me is LinkedIn."
+    "text": "I’m an enterprise architect with 20 years of experience, from systems administration and DevOps to leading technology strategy for international organisations. Today I design how large enterprises adopt generative and agentic AI in a way that is secure, governed and production-ready.\nAt NTT DATA I work as an Expert Architect on agentic AI for financial services: governance of agents and coding assistants, integration of enterprise capabilities through MCP, security for AI platforms, and AI across the software development lifecycle. Before that, as Lead Enterprise Architect at T-Systems in Frankfurt, I owned technology, MLOps and cloud strategy, and rolled out Kore.ai as the standard virtual-assistant platform. Earlier I was an enterprise architect and DevOps engineer at NGA Human Resources in Brussels. In 2022–2023 I founded an AI-powered edtech startup and built its product end to end.\nI like to ride the architect elevator: from the executive decision down to Kubernetes, certificates and pipelines. I also enjoy mentoring and helping colleagues grow.\nI trained as a researcher. I hold a joint PhD from Ghent University and the University of Granada (2013) on storing and querying imprecise temporal information in databases, with a dozen peer-reviewed papers at venues such as IPMU, FQAS, EUSFLAT and the International Journal of Computational Intelligence Systems. In 2026 I gave a tutorial on engineering reliable multi-agent systems at IEEE CAI. See Talks & Papers.\n\nI’m also a violinist and play in the string quartet Tres Más Uno: YouTube · Instagram.\nThe best way to reach me is LinkedIn."
   },
   {
     "objectID": "music.html",
@@ -1362,27 +1362,55 @@
     "href": "talks.html",
     "title": "Talks & Papers",
     "section": "",
-    "text": "Year\nEvent\nTalk\n\n\n\n\n2026\nIEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada\nTutorial 3: engineering and reliability of multi-agent systems\n\n\n2011\nFlexible Query Answering Systems (FQAS 2011), Ghent\nBipolar fuzzy querying of temporal databases"
+    "text": "Year\nEvent\nTalk\n\n\n\n\n2026\nIEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada\nTutorial 3: engineering and reliability of multi-agent systems\n\n\n2013\nFlexible Query Answering Systems (FQAS 2013)\nBipolar Querying of Valid-Time Intervals Subject to Uncertainty\n\n\n2013\nEuropean Society for Fuzzy Logic and Technology (EUSFLAT 2013), Milan\nA Comparison of Approaches to Model Uncertainty in Time Intervals\n\n\n2012\nInformation Processing and Management of Uncertainty (IPMU 2012)\nA Possibilistic Valid-Time Model\n\n\n2012\nInformation Processing and Management of Uncertainty (IPMU 2012)\nEvaluating Possibilistic Valid-Time Queries\n\n\n2012\n2nd World Conference on Soft Computing\nVisualising and Handling Uncertain Time Intervals in a Two-dimensional Triangular Space\n\n\n2012\nIADIS International Conference Information Systems\nUses of Fuzzy Temporal Databases on Information Systems\n\n\n2012\nCongreso Español sobre Tecnologías y Lógica Fuzzy (ESTYLF 2012), Valladolid\nPossibilistic Evaluation of Fuzzy Temporal Intervals\n\n\n2011\nFlexible Query Answering Systems (FQAS 2011), Ghent\nBipolar Fuzzy Querying of Temporal Databases\n\n\n2011\nFlexible Query Answering Systems (FQAS 2011), Ghent\nGeneralised Fuzzy Types and Querying: Implementation within the Hibernate Framework\n\n\n2011\nFlexible Query Answering Systems (FQAS 2011), Ghent\nA Fuzzy Valid-Time Model for Relational Databases within the Hibernate Framework\n\n\n2011\nIADIS International Conference Information Systems\nAn Open Source Framework for Fuzzy Representation and Querying in Fuzzy Databases\n\n\n2011\nJornadas Andaluzas de Informática 2011\nConsultas bipolares en bases de datos temporales: aplicación en bases de datos con datos históricos"
   },
   {
     "objectID": "talks.html#talks",
     "href": "talks.html#talks",
     "title": "Talks & Papers",
     "section": "",
-    "text": "Year\nEvent\nTalk\n\n\n\n\n2026\nIEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada\nTutorial 3: engineering and reliability of multi-agent systems\n\n\n2011\nFlexible Query Answering Systems (FQAS 2011), Ghent\nBipolar fuzzy querying of temporal databases"
+    "text": "Year\nEvent\nTalk\n\n\n\n\n2026\nIEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada\nTutorial 3: engineering and reliability of multi-agent systems\n\n\n2013\nFlexible Query Answering Systems (FQAS 2013)\nBipolar Querying of Valid-Time Intervals Subject to Uncertainty\n\n\n2013\nEuropean Society for Fuzzy Logic and Technology (EUSFLAT 2013), Milan\nA Comparison of Approaches to Model Uncertainty in Time Intervals\n\n\n2012\nInformation Processing and Management of Uncertainty (IPMU 2012)\nA Possibilistic Valid-Time Model\n\n\n2012\nInformation Processing and Management of Uncertainty (IPMU 2012)\nEvaluating Possibilistic Valid-Time Queries\n\n\n2012\n2nd World Conference on Soft Computing\nVisualising and Handling Uncertain Time Intervals in a Two-dimensional Triangular Space\n\n\n2012\nIADIS International Conference Information Systems\nUses of Fuzzy Temporal Databases on Information Systems\n\n\n2012\nCongreso Español sobre Tecnologías y Lógica Fuzzy (ESTYLF 2012), Valladolid\nPossibilistic Evaluation of Fuzzy Temporal Intervals\n\n\n2011\nFlexible Query Answering Systems (FQAS 2011), Ghent\nBipolar Fuzzy Querying of Temporal Databases\n\n\n2011\nFlexible Query Answering Systems (FQAS 2011), Ghent\nGeneralised Fuzzy Types and Querying: Implementation within the Hibernate Framework\n\n\n2011\nFlexible Query Answering Systems (FQAS 2011), Ghent\nA Fuzzy Valid-Time Model for Relational Databases within the Hibernate Framework\n\n\n2011\nIADIS International Conference Information Systems\nAn Open Source Framework for Fuzzy Representation and Querying in Fuzzy Databases\n\n\n2011\nJornadas Andaluzas de Informática 2011\nConsultas bipolares en bases de datos temporales: aplicación en bases de datos con datos históricos"
   },
   {
-    "objectID": "talks.html#phd-theses",
-    "href": "talks.html#phd-theses",
+    "objectID": "talks.html#phd-thesis",
+    "href": "talks.html#phd-thesis",
     "title": "Talks & Papers",
-    "section": "PhD theses",
-    "text": "PhD theses\n\nFuzzy Temporal Information Treatment in Relational Databases. Ghent University, Department of Telecommunications and Information Processing, 2013. Read the thesis.\nPhD in Computer Science and Artificial Intelligence, University of Granada, Intelligent Databases and Information Systems group (IdBIS), 2013. Read the thesis."
+    "section": "PhD thesis",
+    "text": "PhD thesis\nFuzzy Temporal Information Treatment in Relational Databases. Joint PhD, Ghent University and University of Granada, 2013. Supervised by Prof. Dr. Olga Pons Capote and Prof. Dr. Guy De Tré.\nThe thesis proposes a formal model, based on possibility theory and fuzzy set theory, to store and query imperfect time intervals in relational databases: when something happened is known only approximately, and queries still need a meaningful answer. University of Granada repository · Ghent University repository"
   },
   {
-    "objectID": "talks.html#research-work",
-    "href": "talks.html#research-work",
+    "objectID": "talks.html#research-in-brief",
+    "href": "talks.html#research-in-brief",
     "title": "Talks & Papers",
-    "section": "Research work",
-    "text": "Research work\n\nBipolar querying of temporal databases (2011).\nA fuzzy valid-time model for relational databases within the Hibernate framework (2009–2011).\nGeneralised fuzzy types and querying: implementation within the Hibernate framework (2009–2011).\nPossibilistic evaluation of fuzzy temporal intervals."
+    "section": "Research in brief",
+    "text": "Research in brief\nReal data about time is often imprecise: “around 2010”, “sometime in spring”, “between March and May”. My research asked how a database can store that uncertainty honestly and still answer questions such as did A happen before B? Instead of a yes or no, the answer is a pair of degrees, how possible and how certain it is. The work covered the data model, a query language, bipolar queries (what the user wants and what they reject) and implementations on relational databases using the Hibernate framework.\nThe LaTeX sources and research code are on GitHub: politeles/mr-t."
+  },
+  {
+    "objectID": "talks.html#journal-papers",
+    "href": "talks.html#journal-papers",
+    "title": "Talks & Papers",
+    "section": "Journal papers",
+    "text": "Journal papers\n\nJ. E. Pons, N. Marín, O. Pons, C. Billiet, G. De Tré. A Relational Model for the Possibilistic Valid-time Approach. International Journal of Computational Intelligence Systems 5(6), 1068–1088, 2012. DOI · Open access\nA. Bronselaer, J. E. Pons, G. De Tré, O. Pons. Possibilistic Evaluation of Sets. International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems 21(3), 2013."
+  },
+  {
+    "objectID": "talks.html#international-conferences",
+    "href": "talks.html#international-conferences",
+    "title": "Talks & Papers",
+    "section": "International conferences",
+    "text": "International conferences\n\nC. Billiet, J. E. Pons, O. Pons, G. De Tré. Bipolar Querying of Valid-Time Intervals Subject to Uncertainty. Flexible Query Answering Systems (FQAS 2013), LNAI 8132, 401–412, Springer, 2013. DOI\nC. Billiet, J. E. Pons, O. Pons, G. De Tré. A Comparison of Approaches to Model Uncertainty in Time Intervals. 8th Conference of the European Society for Fuzzy Logic and Technology (EUSFLAT 2013), Milan, Atlantis Press, 2013. DOI · Open access\nJ. E. Pons, C. Billiet, O. Pons Capote, G. De Tré. A Possibilistic Valid-Time Model. IPMU 2012, CCIS 297, 420–429, Springer, 2012. DOI\nC. Billiet, J. E. Pons, O. Pons Capote, G. De Tré. Evaluating Possibilistic Valid-Time Queries. IPMU 2012, CCIS 297, 410–419, Springer, 2012. DOI\nG. De Tré, A. Bronselaer, C. Billiet, Y. Qiang, N. Van de Weghe, P. De Maeyer, J. E. Pons, O. Pons. Visualising and Handling Uncertain Time Intervals in a Two-dimensional Triangular Space. 2nd World Conference on Soft Computing, 2012.\nJ. E. Pons, O. Pons. Uses of Fuzzy Temporal Databases on Information Systems. IADIS International Conference Information Systems, 429–432, 2012.\nC. Billiet, J. E. Pons, T. Matthé, G. De Tré, O. Pons Capote. Bipolar Fuzzy Querying of Temporal Databases. Flexible Query Answering Systems (FQAS 2011), Ghent, LNAI 7022, 60–71, Springer, 2011. DOI\nJ. E. Pons, I. Blanco Medina, O. Pons Capote. Generalised Fuzzy Types and Querying: Implementation within the Hibernate Framework. FQAS 2011, 162–173, Springer, 2011.\nJ. E. Pons, O. Pons Capote, I. Blanco Medina. A Fuzzy Valid-Time Model for Relational Databases within the Hibernate Framework. FQAS 2011, 424–435, Springer, 2011.\nJ. E. Pons, O. Pons, I. Blanco Medina. An Open Source Framework for Fuzzy Representation and Querying in Fuzzy Databases. IADIS International Conference Information Systems, 2011."
+  },
+  {
+    "objectID": "talks.html#book-chapters",
+    "href": "talks.html#book-chapters",
+    "title": "Talks & Papers",
+    "section": "Book chapters",
+    "text": "Book chapters\n\nC. Billiet, J. E. Pons, O. Pons Capote, G. De Tré. Bipolarity in the Querying of Temporal Databases. In New Trends in Fuzzy Sets, Intuitionistic Fuzzy Sets, Generalized Nets and Related Topics, Vol. II: Applications, SRI PAS / IBS PAN, 2013.\nJ. E. Pons, O. Pons, I. Blanco Medina. Fuzzy Temporal Information Treatment in Relational DBMS: Theoretical Formulation, Implementation and Applications. In New Trends on Intelligent Systems and Soft Computing, 95–112.\nJ. E. Pons, C. Billiet, O. Pons, G. De Tré. Aspects of Dealing with Imperfect Data in Temporal Databases. In a volume dedicated to Patrick Bosc."
+  },
+  {
+    "objectID": "talks.html#national-conferences-spain",
+    "href": "talks.html#national-conferences-spain",
+    "title": "Talks & Papers",
+    "section": "National conferences (Spain)",
+    "text": "National conferences (Spain)\n\nJ. E. Pons, A. Bronselaer, O. Pons, G. De Tré. Possibilistic Evaluation of Fuzzy Temporal Intervals. XVI Congreso Español sobre Tecnologías y Lógica Fuzzy (ESTYLF 2012), Valladolid, 2012.\nJ. E. Pons, C. Billiet, O. Pons, G. De Tré, E. De Paermentier, J. Deploige. Consultas bipolares en bases de datos temporales: aplicación en bases de datos con datos históricos. Jornadas Andaluzas de Informática 2011, 150–156, 2011."
   }
 ]
