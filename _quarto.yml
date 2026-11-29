@@ -1,22 +1,56 @@
 project:
   type: website
+  resources:
+    - "CNAME"
 
 website:
-  title: "José Enrique Pons Website"
+  title: "José Enrique Pons"
+  description: "Enterprise & AI architecture: agentic AI, AI governance and the engineering behind production AI."
+  site-url: "https://jpons.es"
+  repo-url: "https://github.com/politeles/politeles"
   google-analytics: "G-RQNWGYTYCC"
+  cookie-consent:
+    type: express
+    style: headline
   open-graph: true
+  twitter-card: true
+  search: true
+  page-navigation: true
 
   navbar:
+    left:
+      - href: articles.qmd
+        text: Articles
+      - href: notes.qmd
+        text: Notes
+      - href: talks.qmd
+        text: Talks & Papers
+      - href: projects.qmd
+        text: Projects
+      - href: music.qmd
+        text: Música
+      - href: about.qmd
+        text: About
     right:
-      - about.qmd
+      - icon: rss
+        href: articles.xml
+      - icon: linkedin
+        href: https://www.linkedin.com/in/politeles/
+      - icon: medium
+        href: https://medium.com/@jenrike.pons
       - icon: github
         href: https://github.com/politeles
-resources:
-  - "CNAME"
+
+  page-footer:
+    left: "© José Enrique Pons"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/politeles/
+      - icon: github
+        href: https://github.com/politeles
+
 format:
   html:
     theme: cosmo
     css: styles.css
-
-
-
+    toc: true

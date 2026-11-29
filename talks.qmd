@@ -1,0 +1,27 @@
+---
+title: "Talks & Papers"
+title-block-banner: true
+---
+
+## Talks
+
+| Year | Event | Talk |
+|------|-------|------|
+| 2026 | IEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada | Tutorial 3: engineering and reliability of multi-agent systems |
+| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | Bipolar fuzzy querying of temporal databases |
+
+<!-- TODO: add links to slides or recordings when they can be published. -->
+
+## PhD theses
+
+- **Fuzzy Temporal Information Treatment in Relational Databases.** Ghent University, Department of Telecommunications and Information Processing, 2013. [Read the thesis](https://biblio.ugent.be/publication/4127557).
+- **PhD in Computer Science and Artificial Intelligence**, University of Granada, Intelligent Databases and Information Systems group (IdBIS), 2013. [Read the thesis](https://digibug.ugr.es/handle/10481/30346?locale-attribute=en).
+
+## Research work
+
+- Bipolar querying of temporal databases (2011).
+- A fuzzy valid-time model for relational databases within the Hibernate framework (2009–2011).
+- Generalised fuzzy types and querying: implementation within the Hibernate framework (2009–2011).
+- Possibilistic evaluation of fuzzy temporal intervals.
+
+<!-- TODO: add venue, year and DOI/link for each paper. -->

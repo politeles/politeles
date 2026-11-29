@@ -1,0 +1,20 @@
+---
+title: "Projects"
+title-block-banner: true
+---
+
+## Professional
+
+**Aurelia, self-service virtual assistant (T-Systems, 2018–2022).** Established Kore.ai as the standard conversational AI platform on Open Telekom Cloud, with an IT Service Desk chatbot and an HR self-service bot for employees in India.
+
+**Global Payroll & Payroll Exchange (NGA Human Resources, 2014–2018).** Built and scaled the compute and storage environments that run Global Payroll on private cloud.
+
+## Own projects
+
+**AI-powered edtech app (2022–2023).** A mobile learning app I designed and built end to end in Flutter/Dart with a serverless backend. I wrote about part of its architecture in [Implementing serverless databases in your architecture](posts/2023-09-15-Serverless-db.md).
+
+**[audio_classification](https://github.com/politeles/audio_classification).** Sound classification with machine learning.
+
+**[yt_spotify_playlist_generator](https://github.com/politeles/yt_spotify_playlist_generator).** Uses ChatGPT to build Spotify playlists from YouTube videos.
+
+More on [GitHub](https://github.com/politeles).

@@ -1,0 +1,16 @@
+---
+title: "Articles"
+subtitle: "Agentic AI, AI governance and architecture decisions."
+title-block-banner: true
+toc: false
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  feed: true
+---
+
+I also publish on [Medium](https://medium.com/@jenrike.pons), including a series on multi-agent systems and the GAIA benchmark.
