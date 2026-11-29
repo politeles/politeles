@@ -1,5 +1,6 @@
 ---
 title: "Talks & Papers"
+subtitle: "Talks, my PhD thesis and peer-reviewed research on uncertain time in databases."
 title-block-banner: true
 ---
 
@@ -8,20 +9,66 @@ title-block-banner: true
 | Year | Event | Talk |
 |------|-------|------|
 | 2026 | IEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada | Tutorial 3: engineering and reliability of multi-agent systems |
-| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | Bipolar fuzzy querying of temporal databases |
+| 2013 | Flexible Query Answering Systems (FQAS 2013) | Bipolar Querying of Valid-Time Intervals Subject to Uncertainty |
+| 2013 | European Society for Fuzzy Logic and Technology (EUSFLAT 2013), Milan | A Comparison of Approaches to Model Uncertainty in Time Intervals |
+| 2012 | Information Processing and Management of Uncertainty (IPMU 2012) | A Possibilistic Valid-Time Model |
+| 2012 | Information Processing and Management of Uncertainty (IPMU 2012) | Evaluating Possibilistic Valid-Time Queries |
+| 2012 | 2nd World Conference on Soft Computing | Visualising and Handling Uncertain Time Intervals in a Two-dimensional Triangular Space |
+| 2012 | IADIS International Conference Information Systems | Uses of Fuzzy Temporal Databases on Information Systems |
+| 2012 | Congreso Español sobre Tecnologías y Lógica Fuzzy (ESTYLF 2012), Valladolid | Possibilistic Evaluation of Fuzzy Temporal Intervals |
+| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | Bipolar Fuzzy Querying of Temporal Databases |
+| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | Generalised Fuzzy Types and Querying: Implementation within the Hibernate Framework |
+| 2011 | Flexible Query Answering Systems (FQAS 2011), Ghent | A Fuzzy Valid-Time Model for Relational Databases within the Hibernate Framework |
+| 2011 | IADIS International Conference Information Systems | An Open Source Framework for Fuzzy Representation and Querying in Fuzzy Databases |
+| 2011 | Jornadas Andaluzas de Informática 2011 | Consultas bipolares en bases de datos temporales: aplicación en bases de datos con datos históricos |
 
 <!-- TODO: add links to slides or recordings when they can be published. -->
 
-## PhD theses
+## PhD thesis
 
-- **Fuzzy Temporal Information Treatment in Relational Databases.** Ghent University, Department of Telecommunications and Information Processing, 2013. [Read the thesis](https://biblio.ugent.be/publication/4127557).
-- **PhD in Computer Science and Artificial Intelligence**, University of Granada, Intelligent Databases and Information Systems group (IdBIS), 2013. [Read the thesis](https://digibug.ugr.es/handle/10481/30346?locale-attribute=en).
+**Fuzzy Temporal Information Treatment in Relational Databases.** Joint PhD, Ghent University and University of Granada, 2013. Supervised by Prof. Dr. Olga Pons Capote and Prof. Dr. Guy De Tré.
 
-## Research work
+The thesis proposes a formal model, based on possibility theory and fuzzy set theory, to store and query imperfect time intervals in relational databases: when something happened is known only approximately, and queries still need a meaningful answer. [University of Granada repository](https://digibug.ugr.es/handle/10481/30346) · [Ghent University repository](https://biblio.ugent.be/publication/4127557)
 
-- Bipolar querying of temporal databases (2011).
-- A fuzzy valid-time model for relational databases within the Hibernate framework (2009–2011).
-- Generalised fuzzy types and querying: implementation within the Hibernate framework (2009–2011).
-- Possibilistic evaluation of fuzzy temporal intervals.
+## Research in brief
 
-<!-- TODO: add venue, year and DOI/link for each paper. -->
+Real data about time is often imprecise: "around 2010", "sometime in spring", "between March and May". My research asked how a database can store that uncertainty honestly and still answer questions such as *did A happen before B?* Instead of a yes or no, the answer is a pair of degrees, how possible and how certain it is. The work covered the data model, a query language, bipolar queries (what the user wants and what they reject) and implementations on relational databases using the Hibernate framework.
+
+The LaTeX sources and research code are on GitHub: [politeles/mr-t](https://github.com/politeles/mr-t).
+
+## Journal papers
+
+- J. E. Pons, N. Marín, O. Pons, C. Billiet, G. De Tré. **A Relational Model for the Possibilistic Valid-time Approach.** *International Journal of Computational Intelligence Systems* 5(6), 1068–1088, 2012. [DOI](https://doi.org/10.1080/18756891.2012.747662) · Open access
+- A. Bronselaer, J. E. Pons, G. De Tré, O. Pons. **Possibilistic Evaluation of Sets.** *International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems* 21(3), 2013.
+
+## International conferences
+
+- C. Billiet, J. E. Pons, O. Pons, G. De Tré. **Bipolar Querying of Valid-Time Intervals Subject to Uncertainty.** *Flexible Query Answering Systems (FQAS 2013)*, LNAI 8132, 401–412, Springer, 2013. [DOI](https://doi.org/10.1007/978-3-642-40769-7_35)
+- C. Billiet, J. E. Pons, O. Pons, G. De Tré. **A Comparison of Approaches to Model Uncertainty in Time Intervals.** *8th Conference of the European Society for Fuzzy Logic and Technology (EUSFLAT 2013)*, Milan, Atlantis Press, 2013. [DOI](https://doi.org/10.2991/eusflat.2013.95) · Open access
+- J. E. Pons, C. Billiet, O. Pons Capote, G. De Tré. **A Possibilistic Valid-Time Model.** *IPMU 2012*, CCIS 297, 420–429, Springer, 2012. [DOI](https://doi.org/10.1007/978-3-642-31709-5_43)
+- C. Billiet, J. E. Pons, O. Pons Capote, G. De Tré. **Evaluating Possibilistic Valid-Time Queries.** *IPMU 2012*, CCIS 297, 410–419, Springer, 2012. [DOI](https://doi.org/10.1007/978-3-642-31709-5_42)
+- G. De Tré, A. Bronselaer, C. Billiet, Y. Qiang, N. Van de Weghe, P. De Maeyer, J. E. Pons, O. Pons. **Visualising and Handling Uncertain Time Intervals in a Two-dimensional Triangular Space.** *2nd World Conference on Soft Computing*, 2012.
+- J. E. Pons, O. Pons. **Uses of Fuzzy Temporal Databases on Information Systems.** *IADIS International Conference Information Systems*, 429–432, 2012.
+- C. Billiet, J. E. Pons, T. Matthé, G. De Tré, O. Pons Capote. **Bipolar Fuzzy Querying of Temporal Databases.** *Flexible Query Answering Systems (FQAS 2011)*, Ghent, LNAI 7022, 60–71, Springer, 2011. [DOI](https://doi.org/10.1007/978-3-642-24764-4_6)
+- J. E. Pons, I. Blanco Medina, O. Pons Capote. **Generalised Fuzzy Types and Querying: Implementation within the Hibernate Framework.** *FQAS 2011*, 162–173, Springer, 2011.
+- J. E. Pons, O. Pons Capote, I. Blanco Medina. **A Fuzzy Valid-Time Model for Relational Databases within the Hibernate Framework.** *FQAS 2011*, 424–435, Springer, 2011.
+- J. E. Pons, O. Pons, I. Blanco Medina. **An Open Source Framework for Fuzzy Representation and Querying in Fuzzy Databases.** *IADIS International Conference Information Systems*, 2011.
+
+## Book chapters
+
+- C. Billiet, J. E. Pons, O. Pons Capote, G. De Tré. **Bipolarity in the Querying of Temporal Databases.** In *New Trends in Fuzzy Sets, Intuitionistic Fuzzy Sets, Generalized Nets and Related Topics, Vol. II: Applications*, SRI PAS / IBS PAN, 2013.
+- J. E. Pons, O. Pons, I. Blanco Medina. **Fuzzy Temporal Information Treatment in Relational DBMS: Theoretical Formulation, Implementation and Applications.** In *New Trends on Intelligent Systems and Soft Computing*, 95–112.
+- J. E. Pons, C. Billiet, O. Pons, G. De Tré. **Aspects of Dealing with Imperfect Data in Temporal Databases.** In a volume dedicated to Patrick Bosc.
+
+<!-- TODO: add year and publisher for the last two chapters. -->
+
+## National conferences (Spain)
+
+- J. E. Pons, A. Bronselaer, O. Pons, G. De Tré. **Possibilistic Evaluation of Fuzzy Temporal Intervals.** *XVI Congreso Español sobre Tecnologías y Lógica Fuzzy (ESTYLF 2012)*, Valladolid, 2012.
+- J. E. Pons, C. Billiet, O. Pons, G. De Tré, E. De Paermentier, J. Deploige. **Consultas bipolares en bases de datos temporales: aplicación en bases de datos con datos históricos.** *Jornadas Andaluzas de Informática 2011*, 150–156, 2011.
+
+<!--
+TODO: listed as "under review" in the 2013 thesis. Confirm whether they were published and add them above:
+- C. Barranco, J. M. Medina, J. E. Pons, O. Pons Capote. Building a Fuzzy Valid Time Support Module on a Fuzzy Object-Relational Database. FQAS 2013.
+- J. E. Pons, J. M. Medina, C. Barranco, O. Pons Capote. A Fuzzy Temporal Model built on a Fuzzy Object-Relational Database. Expert Systems with Applications.
+-->

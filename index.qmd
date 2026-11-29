@@ -14,7 +14,7 @@ listing:
     filter-ui: false
 ---
 
-I'm an Expert Architect at NTT DATA, with 20 years spanning development, operations and enterprise architecture in Spain, Belgium and Germany. Before the current AI wave I earned a PhD in Computer Science, working on fuzzy temporal databases at the University of Granada and Ghent University.
+I'm an Expert Architect at NTT DATA, with 20 years spanning development, operations and enterprise architecture in Spain, Belgium and Germany. Before the current AI wave I earned a joint PhD from Ghent University and the University of Granada, working on fuzzy temporal databases.
 
 This site collects what I research and build: long-form [articles](articles.qmd) on agentic AI and architecture, technical [notes](notes.qmd) I keep for myself, [talks and papers](talks.qmd), and some writing on [music](music.qmd). More [about me](about.qmd).
 
